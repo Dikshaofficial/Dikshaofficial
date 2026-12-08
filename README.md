@@ -1,31 +1,55 @@
 # Hi, I'm Diksha! 👋
 
-🎓 MSc Microbiology with Advanced Practice student at Teesside University, UK.
+🎓 MSc Microbiology with Advanced Practice Student at Teesside University, UK.
 
-### About Me
-I am interested in exploring microbiology through scientific research, laboratory techniques and data analysis.
+I am developing my knowledge and practical experience in microbiology through laboratory work, scientific research and data analysis. I am interested in understanding microbial processes and exploring how microbiology contributes to healthcare, biotechnology and environmental research.
 
-### Research Interests
+## 🔬 Research Interests
+
 - Medical Microbiology
-- Environmental Microbiology
-- Microbial Biotechnology
-- Anaerobic Digestion
-- Microbiome Research
+- Clinical Microbiology
 - Antimicrobial Resistance
+- Microbial Biotechnology
+- Microbiome Research
+- Environmental Microbiology
+- Anaerobic Digestion
 
-### Currently Learning
+## 🧫 Laboratory and Research Skills
+
+- Aseptic techniques and microbial cultivation
+- Microbiological media preparation
+- Serial dilution and spread plate techniques
+- Bacterial colony counting and CFU calculations
+- Bioreactor setup and monitoring (developing experience)
+- Laboratory safety and risk assessment
+- Scientific observation and documentation
+
+## 💻 Currently Learning
+
 - Python for Scientific Research
 - Bioinformatics
 - Scientific Data Analysis
-- GitHub and Research Documentation
+- GitHub for Research Documentation
 
-### Academic Background
-- MSc Microbiology with Advanced Practice – Teesside University
-- BSc Life Sciences
+## 🎓 Academic Background
 
-### Research Goals
-To develop my laboratory, computational and research skills and contribute to scientific research in microbiology and biotechnology.
+- **MSc Microbiology with Advanced Practice** – Teesside University, UK
+- **BSc Life Sciences** – Osmania University, India
 
-### Connect With Me
-- ORCID: https://orcid.org/0009-0008-2087-7113
--->
+## 🎯 Research Goals
+
+To strengthen my laboratory, computational and research skills and contribute to scientific research in microbiology, microbial biotechnology and related fields.
+
+## 📂 My Portfolio
+
+Explore my [Microbiology Practical Skills Portfolio](https://github.com/Dikshaofficial/microbiology-practical-skills) to see my laboratory learning, practical projects and developing research skills.
+
+## 🔗 Connect With Me
+
+- **Email:** dikshaofficial.uk@gmail.com
+- **LinkedIn:** [Diksha Yadav Gaddam](https://www.linkedin.com/in/diksha-yadav-gaddam/)
+- **ORCID:** [0009-0008-2087-7113](https://orcid.org/0009-0008-2087-7113)
+
+---
+
+*Learning, exploring and growing through microbiology and scientific research.*
