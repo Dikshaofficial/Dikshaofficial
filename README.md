@@ -13,6 +13,23 @@ I am developing my knowledge and practical experience in microbiology through la
 - Microbiome Research
 - Environmental Microbiology
 - Anaerobic Digestion
+-  ## 🛠️ Skills & Tools
+
+### Laboratory Skills
+![Microbiology](https://img.shields.io/badge/Microbiology-Research-blue)
+![Aseptic Techniques](https://img.shields.io/badge/Aseptic_Techniques-Laboratory-green)
+![Microbial Cultivation](https://img.shields.io/badge/Microbial_Cultivation-Practical-success)
+![Spectrophotometry](https://img.shields.io/badge/Spectrophotometry-Analysis-orange)
+
+### Research & Data
+![Research](https://img.shields.io/badge/Scientific_Research-Learning-blueviolet)
+![Python](https://img.shields.io/badge/Python-Learning-yellow)
+![Bioinformatics](https://img.shields.io/badge/Bioinformatics-Learning-informational)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-Developing-blue)
+
+### Research Documentation
+![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black)
+![ORCID](https://img.shields.io/badge/ORCID-Research_Profile-green)
 
 ## 🧫 Laboratory and Research Skills
 
