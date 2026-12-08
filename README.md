@@ -13,7 +13,7 @@ I am developing my knowledge and practical experience in microbiology through la
 - Microbiome Research
 - Environmental Microbiology
 - Anaerobic Digestion
-    ## 🛠️ Skills & Tools
+ ## 🛠️ Skills & Tools
 
 ### Laboratory Skills
 ![Microbiology](https://img.shields.io/badge/Microbiology-Research-blue)
