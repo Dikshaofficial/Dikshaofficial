@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Diksha! 👋
 
-<!--
-**Dikshaofficial/Dikshaofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Microbiology with Advanced Practice student at Teesside University, UK.
 
-Here are some ideas to get you started:
+### About Me
+I am interested in exploring microbiology through scientific research, laboratory techniques and data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Research Interests
+- Medical Microbiology
+- Environmental Microbiology
+- Microbial Biotechnology
+- Anaerobic Digestion
+- Microbiome Research
+- Antimicrobial Resistance
+
+### Currently Learning
+- Python for Scientific Research
+- Bioinformatics
+- Scientific Data Analysis
+- GitHub and Research Documentation
+
+### Academic Background
+- MSc Microbiology with Advanced Practice – Teesside University
+- BSc Life Sciences
+
+### Research Goals
+To develop my laboratory, computational and research skills and contribute to scientific research in microbiology and biotechnology.
+
+### Connect With Me
+- ORCID: https://orcid.org/0009-0008-2087-7113
 -->
